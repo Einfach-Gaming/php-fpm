@@ -5,8 +5,8 @@
 	"extends": ["github>IPS-Hosting/renovate-config"],
 	"packageRules": [
 		{
-			"description": "Merge major updates automatically too: CI builds the image and runs the smoke test",
-			"matchUpdateTypes": ["major"],
+			"description": "Merge major updates and pins automatically too: CI builds the image and runs the smoke test",
+			"matchUpdateTypes": ["major", "pin", "pinDigest"],
 			"automerge": true
 		},
 		{

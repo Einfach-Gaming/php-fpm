@@ -1,4 +1,4 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # PHP minor version to build. WoltLab Suite 6.1 supports PHP 8.1 - 8.3, PHP 8.4 requires WoltLab Suite 6.2+.
 ARG PHP_VERSION=8.3
