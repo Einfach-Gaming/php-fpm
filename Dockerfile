@@ -4,7 +4,7 @@
 ARG PHP_VERSION=8.3
 ARG DEBIAN_RELEASE=bookworm
 
-FROM mlocati/php-extension-installer:2.13.4 AS php-extension-installer
+FROM mlocati/php-extension-installer:2.13.4@sha256:584fcc217b94a10187367552f6571cd8680ee4bf22bd752f1087a7d55e35e7de AS php-extension-installer
 
 FROM php:${PHP_VERSION}-fpm-${DEBIAN_RELEASE}
 
