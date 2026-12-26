@@ -1,10 +1,10 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # PHP minor version to build. WoltLab Suite 6.1 supports PHP 8.1 - 8.3, PHP 8.4 requires WoltLab Suite 6.2+.
 ARG PHP_VERSION=8.3
 ARG DEBIAN_RELEASE=bookworm
 
-FROM mlocati/php-extension-installer:2.13.4 AS php-extension-installer
+FROM mlocati/php-extension-installer:2.13.4@sha256:584fcc217b94a10187367552f6571cd8680ee4bf22bd752f1087a7d55e35e7de AS php-extension-installer
 
 FROM php:${PHP_VERSION}-fpm-${DEBIAN_RELEASE}
 

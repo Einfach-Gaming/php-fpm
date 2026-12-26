@@ -1,0 +1,19 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"enabled": true,
+	"baseBranchPatterns": ["main"],
+	"extends": ["github>IPS-Hosting/renovate-config"],
+	"packageRules": [
+		{
+			"description": "Merge major updates and pins automatically too: CI builds the image and runs the smoke test",
+			"matchUpdateTypes": ["major", "pin", "pinDigest"],
+			"automerge": true
+		},
+		{
+			"description": "The PHP minor version is controlled by the build matrix, never bump it automatically",
+			"matchDatasources": ["docker"],
+			"matchPackageNames": ["php"],
+			"enabled": false
+		}
+	]
+}
